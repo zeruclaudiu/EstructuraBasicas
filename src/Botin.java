@@ -10,7 +10,7 @@ public class Botin {
         int[] billetes = {10, 20, 50, 100, 200, 500};
     }
 
-public static Map<Integer, ArrayList<Integer>> repartir(int[] billetes,int ladrones){
+public static Map<Integer, ArrayList<Integer>> repartir(int ladrones, int[] billetes){
             ArrayList<Integer> billetesLadron;
             Map<Integer, ArrayList<Integer>> botin = new HashMap<>();
             for (int i = 0; i < billetes.length; i++) {
