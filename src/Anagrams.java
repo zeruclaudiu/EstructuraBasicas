@@ -8,10 +8,10 @@ public class Anagrams {
         System.out.println(anagrams(minGroupSize));
     }
     public static String anagrams(int minGroupSize) throws IOException{
-        BufferedReader reader = new BufferedReader(new FileReader("resources/spanish-dict.txt"));
         String palabra, anagrama;
         String resultado = "";
         Map<String, ArrayList<String>> mapa = new HashMap<>();
+        BufferedReader reader = new BufferedReader(new FileReader("resources/spanish-dict.txt"));
         while ((palabra = reader.readLine())!=null) {
             //Trabajar con line
             anagrama=alphabetize(palabra);
@@ -19,7 +19,6 @@ public class Anagrams {
             lista.add(palabra);
             mapa.put(anagrama, lista);
         }
-        reader.close();
 
         for (List<String> lista : mapa.values()){
             if (lista.size() >= minGroupSize){
