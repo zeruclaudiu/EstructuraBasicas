@@ -5,6 +5,16 @@ public class FelipeTarea {
     private int prioridad;
     private int duracion;
 
+    @Override
+    public int compareTo(Coche otro) {
+        if (this.prioridad == otro.prioridad) {
+            return this.year - otro.year;
+        }
+        return this.cantidad - otro.cantidad;
+    }
+
+
+
 
     public FelipeTarea(int cantidadTarea, int prioridad, int duracion) {
         this.cantidadTarea = cantidadTarea;
